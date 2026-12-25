@@ -1,5 +1,7 @@
 # 研究员十日训练 · Margin Desk
 
+[Hugging Face · Live practice](https://huggingface.co/spaces/shengtenghou4/margin-desk)
+
 [在线试用 / Try it](https://shengtenghou4-star.github.io/margin-desk/) · [离线下载 / Download](https://github.com/shengtenghou4-star/margin-desk/releases/download/v1.0.0-rc.2/margin-desk.html) · [反馈 / Issues](https://github.com/shengtenghou4-star/margin-desk/issues)
 
 **成本涨了，毛利率会少几个点？**
